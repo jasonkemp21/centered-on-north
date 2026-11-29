@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Centered on North website concept</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Concept site for Centered on North, a Pilates and wellness studio at 435 W North Avenue in Chicago. Not the studio's live site.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231a2428'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%239ad6d8' stroke-width='2.5'/%3E%3Cpath d='M16 3v26' stroke='%23f3b938' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="conceptbar" role="note">
+  <div class="wrap">
+    <p>Concept by Jason Kemp. Not the business's live site. Nothing here books or charges.</p>
+    <button class="textbtn" type="button" data-open="about">About this concept</button>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="mark" href="#home" aria-label="Centered on North, home"><b>Centered</b><span>on North</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#classes" data-nav="classes">Classes</a>
+      <a href="#private" data-nav="private">Private sessions</a>
+      <a href="#wellness" data-nav="wellness">Wellness</a>
+      <a href="#pricing" data-nav="pricing">Pricing</a>
+      <a href="#team" data-nav="team">Team</a>
+      <a href="#visit" data-nav="visit">Visit</a>
+      <a class="btn sun sm" href="#classes">Book a class</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- HOME -->
+<section class="view" data-view="home" data-title="Pilates and wellness in Old Town">
+  <div class="hero">
+    <img class="hero-img" src="img/studio-reformers.webp" width="2000" height="1614" alt="Three people working on reformers with white tower frames in the studio, mirrors behind them" fetchpriority="high">
+    <div class="wrap">
+      <p class="label"><span class="spring" aria-hidden="true"></span>435 W North Avenue, Chicago</p>
+      <h1>We make Pilates <em>personal.</em></h1>
+      <p class="lede">Small group equipment classes, one-on-one sessions and bodywork in a sunlit studio between Old Town and Lincoln Park.</p>
+      <div class="hero-cta">
+        <a class="btn sun" href="#classes">Book a class</a>
+        <a class="btn ghost" href="#private" data-jump="req-private">Start with a private session</a>
+      </div>
+    </div>
+  </div>
+  <div class="band aqua starter">
+    <div class="ticket-dock">
+      <div class="wrap"><div class="ticket" id="ticket" aria-live="polite"></div></div>
+    </div>
+    <div class="wrap starter-grid">
+      <div class="stack-lg">
+        <div class="stack">
+          <p class="label"><span class="spring" aria-hidden="true"></span>Start here</p>
+          <h2 id="starter-q">Where are you <em>starting?</em></h2>
+        </div>
+        <div class="starter-opts" role="radiogroup" aria-labelledby="starter-q">
+          <button type="button" role="radio" aria-checked="true" data-start="new">I am new to Pilates</button>
+          <button type="button" role="radio" aria-checked="false" tabindex="-1" data-start="reformer">I have done reformer before</button>
+          <button type="button" role="radio" aria-checked="false" tabindex="-1" data-start="bodywork">I am here for bodywork</button>
+        </div>
+      </div>
+      <div class="starter-panels" aria-live="polite">
+        <article data-panel="new">
+          <p class="label">The studio's way in</p>
+          <div class="bigprice">$360</div>
+          <h3>Three private sessions</h3>
+          <p>The intro package teaches alignment, cueing and the basic exercises one-on-one, and how to modify them if you have an injury. After that, group classes make sense.</p>
+          <a class="btn" href="#private" data-jump="req-private">Request your first session</a>
+        </article>
+        <article data-panel="reformer" hidden>
+          <p class="label">Jump into a class</p>
+          <div class="bigprice">$42</div>
+          <h3>One small group class</h3>
+          <p>Fifty minutes on Allegro 2 reformers and Towers. First time here? Take 20% off your first class or package with code <span class="code">Class20</span>.</p>
+          <a class="btn" href="#classes">Pick a class</a>
+        </article>
+        <article data-panel="bodywork" hidden>
+          <p class="label">New client offer</p>
+          <div class="bigprice">$120</div>
+          <h3>First acupuncture and cupping session</h3>
+          <p>Sixty minutes. The studio also offers myofascial release and Fascial Stretch Therapy, each booked by request with the practitioner.</p>
+          <a class="btn" href="#wellness" data-jump="req-wellness">Request a session</a>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <div class="band dark">
+    <div class="wrap stack-lg">
+      <div class="stack">
+        <p class="label"><span class="spring" aria-hidden="true"></span>The schedule</p>
+        <h2>A week on the <em>reformers.</em></h2>
+        <p>Tap any class to reserve it. Every class is 50 minutes. Tap a class name to find it in the week.</p>
+      </div>
+      <div data-week></div>
+      <p class="sched-note" data-sched-note></p>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap stack-lg">
+      <div class="stack">
+        <p class="label"><span class="spring" aria-hidden="true"></span>What we offer</p>
+        <h2>Three ways to <em>work with us.</em></h2>
+      </div>
+      <div class="tiles">
+        <a class="tile" href="#classes">
+          <img src="img/group-class.webp" width="1600" height="1279" loading="lazy" alt="Two people in the studio holding Pilates rings at chest height">
+          <span class="tile-body"><span class="label">Single class $42</span><b>Small group classes</b><span class="txt">Seven equipment classes, from the slower Align &amp; Center to Cardio Jump Board.</span><span class="go">Classes and schedule</span></span>
+        </a>
+        <a class="tile" href="#private">
+          <img src="img/private-session.webp" width="1600" height="1200" loading="lazy" alt="An instructor guiding a client's shoulders during a private session">
+          <span class="tile-body"><span class="label">Single session from $120</span><b>Private and duet sessions</b><span class="txt">Fifty minutes built around what will deepen your practice and challenge your range.</span><span class="go">Private sessions</span></span>
+        </a>
+        <a class="tile" href="#wellness">
+          <img src="img/stretch-therapy.webp" width="1600" height="1300" loading="lazy" alt="A practitioner stretching a client's leg on a treatment table">
+          <span class="tile-body"><span class="label">First session $120</span><b>Wellness services</b><span class="txt">Acupuncture, cupping, myofascial release and Fascial Stretch Therapy.</span><span class="go">Wellness services</span></span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="band dark">
+    <div class="wrap stack-lg">
+      <p class="label"><span class="spring" aria-hidden="true"></span>In the room</p>
+      <p class="bigwords">Allegro 2 reformers <i aria-hidden="true"></i> <em>Towers</em> <i aria-hidden="true"></i> Jump Board <i aria-hidden="true"></i> <em>Bodhi Suspension</em> <i aria-hidden="true"></i> CoreAlign</p>
+      <p>Modifying for an injury, a spinal condition or pregnancy? The studio asks that you start with a private session before joining a group class.</p>
+    </div>
+  </div>
+
+  <div class="band people">
+    <div class="wrap people-grid">
+      <figure class="portrait"><img src="img/sarah-cohen.webp" width="1200" height="960" loading="lazy" alt="Sarah Cohen, owner and senior instructor"></figure>
+      <div class="stack-lg">
+        <p class="label"><span class="spring" aria-hidden="true"></span>The people</p>
+        <blockquote>
+          &ldquo;The most rewarding part of teaching Pilates is watching my clients start to move better.&rdquo;
+          <footer>Sarah Cohen, owner and senior instructor</footer>
+        </blockquote>
+        <ul class="faces" aria-label="The rest of the team">
+          <li><a href="#team"><img src="img/team-lynne.webp" width="640" height="640" loading="lazy" alt="">Lynne</a></li>
+          <li><a href="#team"><img src="img/team-kathrine.webp" width="640" height="640" loading="lazy" alt="">Kathrine</a></li>
+          <li><a href="#team"><img src="img/team-jeremy.webp" width="640" height="640" loading="lazy" alt="">Jeremy</a></li>
+          <li><a href="#team"><img src="img/team-kari.webp" width="640" height="640" loading="lazy" alt="">Kari</a></li>
+          <li><a href="#team"><img src="img/team-shannon.webp" width="640" height="640" loading="lazy" alt="">Shannon</a></li>
+          <li><a href="#team"><img src="img/team-amy.webp" width="640" height="640" loading="lazy" alt="">Amy</a></li>
+        </ul>
+        <div class="hero-cta"><a class="btn" href="#team">Meet the team</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band paper">
+    <div class="wrap visit-grid">
+      <figure class="map">
+          <svg viewBox="0 0 560 380" role="img" aria-label="Sketch map. The studio is on North Avenue at Hudson Avenue. Metered parking is on North Avenue and Hudson Avenue by the studio. Free street parking is sometimes available on Cleveland, Hudson and Sedgwick north of North Avenue.">
+            <g stroke="#ffffff" stroke-linecap="butt" fill="none">
+              <path d="M0 236H560" stroke-width="30"/>
+              <path d="M110 0V380M300 0V380M470 0V380" stroke-width="18"/>
+            </g>
+            <g fill="none" stroke="#0b6a72" stroke-width="4" stroke-dasharray="10 7">
+              <path d="M96 24V200M124 24V200M286 24V200M314 24V200M456 24V200M484 24V200"/>
+            </g>
+            <g fill="none" stroke="#eeb21c" stroke-width="5">
+              <path d="M150 256H286M314 256H420M286 262V318M314 262V318"/>
+            </g>
+            <g font-family="Instrument Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#4d5d64" letter-spacing="1">
+              <text x="14" y="240">W NORTH AVE</text>
+              <text transform="translate(114 196) rotate(-90)">N CLEVELAND AVE</text>
+              <text transform="translate(304 196) rotate(-90)">N HUDSON AVE</text>
+              <text transform="translate(474 196) rotate(-90)">N SEDGWICK ST</text>
+            </g>
+            <g font-family="Fraunces, Georgia, serif" font-style="italic" font-size="18" fill="#9fb0b2" text-anchor="middle">
+              <text x="385" y="110">Lincoln Park</text>
+              <text x="385" y="340">Old Town</text>
+            </g>
+            <circle cx="262" cy="282" r="26" fill="#84d3d4" opacity="0.45"/>
+            <circle cx="262" cy="282" r="11" fill="#0f1719"/>
+            <circle cx="262" cy="282" r="4" fill="#ffc940"/>
+            <g font-family="Instrument Sans, Arial, sans-serif" fill="#0f1719">
+              <text x="246" y="278" text-anchor="end" font-size="15" font-weight="700">Centered on North</text>
+              <text x="246" y="296" text-anchor="end" font-size="13">435 W North Ave</text>
+            </g>
+            <g transform="translate(526 34)" fill="none" stroke="#0f1719" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M0 22V-8M-7 0L0 -9L7 0"/>
+            </g>
+            <text x="526" y="74" text-anchor="middle" font-family="Instrument Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f1719">N</text>
+          </svg>
+          <figcaption><span style="--k:#eeb21c">Metered parking</span><span style="--k:#0b6a72">Free street parking, sometimes</span><em>Sketch from the studio's parking notes. Not to scale.</em></figcaption>
+        </figure>
+      <div class="stack-lg">
+        <div class="stack">
+          <p class="label"><span class="spring" aria-hidden="true"></span>Visit</p>
+          <h2>North Avenue <em>at Hudson.</em></h2>
+        </div>
+        <div class="facts col">
+          <div>
+            <p class="label">Address</p>
+            <address class="big">435 W North Avenue<br>Chicago, IL 60610</address>
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=435+W+North+Ave%2C+Chicago%2C+IL+60610" target="_blank" rel="noopener">Get directions</a>
+          </div>
+          <div>
+            <p class="label">Phone</p>
+            <p class="big copyable num">(312) 255-8883</p>
+            <a href="tel:+13122558883">Call the studio</a>
+          </div>
+          <div>
+            <p class="label">Parking</p>
+            <p>Metered parking on Hudson and on North Avenue in front of the studio. Free street parking is sometimes open to the north.</p>
+            <a href="#visit">More on visiting</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLASSES -->
+<section class="view" data-view="classes" data-title="Classes" hidden>
+  <header class="banner photo">
+    <img src="img/group-class.webp" width="1600" height="1279" style="object-position:center 16%" alt="Two people in the studio holding Pilates rings at chest height">
+    <div class="wrap">
+      <p class="label"><span class="spring" aria-hidden="true"></span>Small group equipment classes</p>
+      <h1>Pick a <em>class.</em></h1>
+      <p class="lede">Every class is 50 minutes on the studio's reformers and Towers. Choose a time and reserve it here.</p>
+    </div>
+  </header>
+  <div class="wrap">
+    <div class="intro-strip">
+      <p><strong>First time at Centered?</strong> Take 20% off your first in-studio small group class or package. Use code <span class="code">Class20</span> at checkout.</p>
+      <p class="small">Class purchases expire 3 months from purchase.</p>
+    </div>
+  </div>
+
+  <div class="band dark" style="padding-top:clamp(2.5rem,5vw,3.5rem)">
+    <div class="wrap stack-lg">
+      <div class="stack">
+        <p class="label"><span class="spring" aria-hidden="true"></span>The schedule</p>
+        <h2>A week on the <em>reformers.</em></h2>
+        <p>Tap any class to reserve it. Tap a class name to find it in the week.</p>
+      </div>
+      <div data-week></div>
+      <p class="sched-note" data-sched-note></p>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap stack-lg">
+      <div class="stack">
+        <p class="label"><span class="spring" aria-hidden="true"></span>The classes</p>
+        <h2>Seven classes, <em>each in its own color.</em></h2>
+      </div>
+      <div class="classlist" id="classlist"></div>
+      <p class="small">Classes with the Jump Board are not suitable for prenatal clients. If you are modifying for an injury, a spinal condition, pregnancy or another special case, the studio strongly advises a private session before joining a small group class.</p>
+    </div>
+  </div>
+
+  <div class="band paper tight">
+    <div class="wrap pricegrid">
+      <table class="prices">
+        <caption>Small group classes</caption>
+        <tbody>
+          <tr><th scope="row">Single class</th><td>$42</td></tr>
+          <tr><th scope="row">5 pack</th><td>$200</td></tr>
+          <tr><th scope="row">10 pack</th><td>$380</td></tr>
+          <tr><th scope="row">Monthly membership<small>30 days of unlimited classes</small></th><td>$319</td></tr>
+        </tbody>
+      </table>
+      <div class="stack">
+        <h3>Good to know</h3>
+        <ul class="fine">
+          <li>Class packages expire within 3 months of purchase.</li>
+          <li>Classes are non-transferable and non-refundable.</li>
+          <li>Cancel at least 24 hours ahead to avoid being charged the full rate.</li>
+          <li>Group classes are paid online. Visa and MasterCard are accepted.</li>
+        </ul>
+        <a href="#pricing">All pricing</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRIVATE -->
+<section class="view" data-view="private" data-title="Private sessions" hidden>
+  <header class="banner photo">
+    <img src="img/private-session.webp" width="1600" height="1200" alt="An instructor guiding a client's shoulders during a private session">
+    <div class="wrap">
+      <p class="label"><span class="spring" aria-hidden="true"></span>Private and duet sessions</p>
+      <h1>Fifty minutes, built around <em>you.</em></h1>
+      <p class="lede">One-on-one time dedicated to what will deepen your practice, challenge your range and cultivate your awareness.</p>
+      <div class="hero-cta"><a class="btn" href="#private" data-jump="req-private">Request a session</a></div>
+    </div>
+  </header>
+  <div class="wrap split top">
+    <div class="stack-lg">
+      <img src="img/reformer-stretch.webp" width="1600" height="1067" loading="lazy" alt="A client in a side stretch on a reformer, with a second client behind her">
+      <div class="stack">
+        <h2>New here? Start with three.</h2>
+        <p>New clients are invited to begin with an intro package of three private sessions at a reduced cost. It covers optimal alignment, Pilates cueing and basic choreography. If you have past or current injuries, it is also where you learn to modify the exercises used in group classes.</p>
+        <p>Recovering from an injury? The team is experienced with injuries, chronic pain and physical limitations. Please check with your physician before you begin.</p>
+      </div>
+      <table class="prices">
+        <caption>Private session pricing</caption>
+        <tbody>
+          <tr><th scope="row">First 3 private sessions<small>New clients</small></th><td>$360</td></tr>
+          <tr><th scope="row">First 3 duet sessions<small>New clients, per attendee</small></th><td>$340</td></tr>
+          <tr><th scope="row">Single session<small>Associate instructor</small></th><td>$120</td></tr>
+          <tr><th scope="row">Duet session<small>Associate instructor</small></th><td>$100</td></tr>
+          <tr><th scope="row">Single session<small>Owner or senior instructor</small></th><td>$130</td></tr>
+          <tr><th scope="row">Duet session<small>Owner or senior instructor</small></th><td>$110</td></tr>
+        </tbody>
+      </table>
+      <ul class="fine">
+        <li>Private packages expire within 6 months of purchase. Intro offers expire one month from purchase.</li>
+        <li>Payment for private and duet sessions is made directly to the instructor.</li>
+        <li>Cancel directly with your instructor at least 24 hours ahead.</li>
+      </ul>
+    </div>
+    <form class="card stack" id="req-private" data-form="private" data-kind="Private session request">
+      <h2>Request a session</h2>
+      <p class="small">Tell us when you are free. The studio matches you with an instructor and replies to confirm a time.</p>
+      <div class="fields">
+        <div class="field"><label for="pv-name">Name</label><input id="pv-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="pv-email">Email</label><input id="pv-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field full"><label for="pv-phone">Phone <span class="opt">(optional)</span></label><input id="pv-phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="field full"><label for="pv-type">Session</label>
+          <select id="pv-type" name="session">
+            <option>Intro package, 3 private sessions</option>
+            <option>Intro package, 3 duet sessions</option>
+            <option>Single private session</option>
+            <option>Duet session</option>
+          </select>
+        </div>
+        <div class="field full"><label for="pv-when">Days and times that work</label><input id="pv-when" name="when" placeholder="Weekday mornings, Saturday before noon" required></div>
+        <div class="field full"><label for="pv-notes">Anything your instructor should know? <span class="opt">(optional)</span></label><textarea id="pv-notes" name="notes"></textarea></div>
+      </div>
+      <button class="btn" type="submit">Send request</button>
+      <p class="demo-flag">Demo form. It saves to this browser only and shows up in the staff inbox. Nothing is sent to the studio.</p>
+    </form>
+  </div>
+</section>
+
+<!-- WELLNESS -->
+<section class="view" data-view="wellness" data-title="Wellness services" hidden>
+  <header class="banner photo">
+    <img src="img/stretch-therapy.webp" width="1600" height="1300" alt="A practitioner stretching a client's leg on a treatment table">
+    <div class="wrap">
+      <p class="label"><span class="spring" aria-hidden="true"></span>Wellness services</p>
+      <h1>Bodywork under the <em>same roof.</em></h1>
+      <p class="lede">Acupuncture, cupping, myofascial release and Fascial Stretch Therapy with the studio's own practitioners.</p>
+      <div class="hero-cta"><a class="btn" href="#wellness" data-jump="req-wellness">Request a session</a></div>
+    </div>
+  </header>
+  <div class="wrap split top">
+    <div class="stack-lg">
+      <div class="stack">
+        <h3>Fascial Stretch Therapy (FST)</h3>
+        <p>A stretching technique based on the body's fascial net system. Each session is tailored to you. Some clients come once or twice a week, others once a month or as needed. With Shannon Hershman.</p>
+        <h3>Acupuncture</h3>
+        <p>Thin needles placed at specific points on the body, a technique that began in China more than 4,000 years ago. With Kari Schwager.</p>
+        <h3>Cupping</h3>
+        <p>Cups create a vacuum on the skin. Part of the acupuncture, cupping and myofascial therapy sessions.</p>
+        <h3>Myofascial trigger point therapy</h3>
+        <p>Static pressure, friction and other techniques used to release tight bands within a muscle.</p>
+      </div>
+      <table class="prices">
+        <caption>Wellness pricing</caption>
+        <tbody>
+          <tr><th scope="row">First acupuncture and cupping session<small>60 minutes, new clients</small></th><td>$120</td></tr>
+          <tr><th scope="row">FST intro 2 pack<small>Two 55 minute sessions, new clients</small></th><td>$250</td></tr>
+          <tr><th scope="row">Acupuncture, cupping and myofascial therapy<small>60 minutes</small></th><td>$125</td></tr>
+          <tr><th scope="row">Acupuncture, cupping and myofascial therapy<small>90 minutes</small></th><td>$185</td></tr>
+          <tr><th scope="row">Fascial Stretch Therapy<small>55 minutes</small></th><td>$150</td></tr>
+        </tbody>
+      </table>
+      <ul class="fine"><li>Intro offers expire one month from purchase unless the offer says otherwise.</li></ul>
+    </div>
+    <form class="card stack" id="req-wellness" data-form="wellness" data-kind="Wellness request">
+      <h2>Request a session</h2>
+      <p class="small">Pick a service and tell us when you are free. The practitioner replies to confirm.</p>
+      <div class="fields">
+        <div class="field"><label for="wl-name">Name</label><input id="wl-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="wl-email">Email</label><input id="wl-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field full"><label for="wl-type">Service</label>
+          <select id="wl-type" name="service">
+            <option>First acupuncture and cupping session</option>
+            <option>FST intro 2 pack</option>
+            <option>Acupuncture, cupping and myofascial therapy, 60 minutes</option>
+            <option>Acupuncture, cupping and myofascial therapy, 90 minutes</option>
+            <option>Fascial Stretch Therapy, 55 minutes</option>
+          </select>
+        </div>
+        <div class="field full"><label for="wl-when">Days and times that work</label><input id="wl-when" name="when" placeholder="Tuesday or Thursday after 5" required></div>
+      </div>
+      <button class="btn" type="submit">Send request</button>
+      <p class="demo-flag">Demo form. It saves to this browser only and shows up in the staff inbox. Nothing is sent to the studio.</p>
+    </form>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="view" data-view="pricing" data-title="Pricing" hidden>
+  <header class="banner aqua plain">
+    
+    <div class="wrap">
+      <p class="label"><span class="spring" aria-hidden="true"></span>Pricing</p>
+      <h1>Every price on <em>one page.</em></h1>
+      <p class="lede">Classes, private sessions, wellness services, parties and gift certificates.</p>
+    </div>
+  </header>
+  <div class="wrap stack-lg">
+    <div class="intro-strip">
+      <p><strong>New client offers.</strong> First 3 private sessions $360. First 3 duet sessions $340 per attendee. 20% off your first small group class or package with code <span class="code">Class20</span>.</p>
+      <a class="btn sm" href="#private" data-jump="req-private">Request a first session</a>
+    </div>
+    <div class="pricegrid">
+      <table class="prices">
+        <caption>Small group classes</caption>
+        <tbody>
+          <tr><th scope="row">Single class</th><td>$42</td></tr>
+          <tr><th scope="row">5 pack</th><td>$200</td></tr>
+          <tr><th scope="row">10 pack</th><td>$380</td></tr>
+          <tr><th scope="row">Monthly membership<small>30 days of unlimited classes</small></th><td>$319</td></tr>
+        </tbody>
+      </table>
+      <table class="prices">
+        <caption>Private and duet sessions</caption>
+        <tbody>
+          <tr><th scope="row">Single session<small>Associate instructor</small></th><td>$120</td></tr>
+          <tr><th scope="row">Duet session<small>Associate instructor</small></th><td>$100</td></tr>
+          <tr><th scope="row">Single session<small>Owner or senior instructor</small></th><td>$130</td></tr>
+          <tr><th scope="row">Duet session<small>Owner or senior instructor</small></th><td>$110</td></tr>
+        </tbody>
+      </table>
+      <table class="prices">
+        <caption>Wellness services</caption>
+        <tbody>
+          <tr><th scope="row">Acupuncture, cupping and myofascial therapy<small>60 minutes</small></th><td>$125</td></tr>
+          <tr><th scope="row">Acupuncture, cupping and myofascial therapy<small>90 minutes</small></th><td>$185</td></tr>
+          <tr><th scope="row">Fascial Stretch Therapy<small>55 minutes</small></th><td>$150</td></tr>
+          <tr><th scope="row">First acupuncture and cupping session<small>60 minutes, new clients</small></th><td>$120</td></tr>
+          <tr><th scope="row">FST intro 2 pack<small>New clients</small></th><td>$250</td></tr>
+        </tbody>
+      </table>
+      <table class="prices">
+        <caption>Private parties</caption>
+        <tbody>
+          <tr><th scope="row">Mat workout, 50 minutes<small>6 to 15 guests</small></th><td>$30 per guest</td></tr>
+          <tr><th scope="row">Equipment workout, 50 minutes<small>4 to 6 guests</small></th><td>$42 per guest</td></tr>
+          <tr><th scope="row">Bubbly toast after class</th><td>$5 per guest</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="fine">
+      <li>Small group class packages expire within 3 months of purchase. Private packages expire within 6 months.</li>
+      <li>Intro offers and promotions expire one month from purchase unless the promotion says otherwise.</li>
+      <li>Classes are non-transferable and non-refundable. The studio's refund terms cover relocation more than 25 miles away, death or disability.</li>
+      <li>Gift certificates expire one year from purchase.</li>
+    </ul>
+    <div class="hero-cta">
+      <a class="btn" href="#classes">Book a class</a>
+      <a class="btn ghost" href="#events">Parties and gift certificates</a>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="view" data-view="team" data-title="Team" hidden>
+  <header class="banner aqua plain">
+    
+    <div class="wrap">
+      <p class="label"><span class="spring" aria-hidden="true"></span>Centered's team</p>
+      <h1>Instructors who study how bodies <em>move.</em></h1>
+      <p class="lede">Dancers, therapists and kinesiology graduates, each with comprehensive Pilates training.</p>
+    </div>
+  </header>
+  <div class="wrap stack-lg">
+    <div class="team">
+      <article>
+        <img src="img/team-sarah.webp" width="640" height="640" loading="lazy" alt="Sarah Cohen">
+        <div class="stack"><h3>Sarah Cohen</h3><p class="role">Owner, senior instructor</p>
+        <p>Combines exercise science and biomechanics to build a Pilates program for each client, from beginner to accomplished athlete.</p>
+        <p class="small">PMA certified Pilates instructor. BASI Comprehensive. B.S. Exercise Physiology, University of Dayton. M.Ed. Physical Education, Elmhurst College. ACSM certified personal trainer. Pregnancy and postpartum corrective exercise specialist.</p></div>
+      </article>
+      <article>
+        <img src="img/team-lynne.webp" width="640" height="640" loading="lazy" alt="Lynne Alberding">
+        <div class="stack"><h3>Lynne Alberding</h3><p class="role">Senior instructor</p>
+        <p>Teaches fundamental through advanced levels on mat and apparatus. Her programs include work for clients with osteoporosis, amputees and people recovering from hip replacement.</p>
+        <p class="small">PMA certified Pilates instructor. BASI Comprehensive. Bodhi Suspension. CoreAlign Levels I, II and III. M.S. Kinesiology, A.T. Still University. Balanced Body Master Faculty.</p></div>
+      </article>
+      <article>
+        <img src="img/team-kathrine.webp" width="640" height="640" loading="lazy" alt="Kathrine Kitzinger">
+        <div class="stack"><h3>Kathrine Kitzinger</h3><p class="role">Senior instructor</p>
+        <p>A dancer, personal trainer and Pilates instructor who works with athletes, dancers and rehab patients.</p>
+        <p class="small">BASI Comprehensive. M.S. Kinesiology with a focus in corrective exercise and rehabilitation, A.T. Still University. BA, University of Iowa.</p></div>
+      </article>
+      <article>
+        <img src="img/team-jeremy.webp" width="640" height="640" loading="lazy" alt="Jeremy Brown">
+        <div class="stack"><h3>Jeremy Brown</h3><p class="role">Senior instructor</p>
+        <p>Came to Pilates in 2001 from martial arts and ballroom dancing. His professional focus is chronic pain syndromes and functional movement.</p>
+        <p class="small">PMA certified Pilates instructor. BASI Comprehensive. Bodhi Suspension. CoreAlign Master Instructor. Licensed Massage Therapist. Balanced Body Master Faculty.</p></div>
+      </article>
+      <article>
+        <img src="img/team-kari.webp" width="640" height="640" loading="lazy" alt="Kari Schwager">
+        <div class="stack"><h3>Kari Schwager</h3><p class="role">Acupuncture, cupping and myofascial release therapist, associate instructor</p>
+        <p>An acupuncturist specializing in orthopedic pain who started her career as a massage therapist and later trained as a Pilates instructor.</p>
+        <p class="small">BASI Comprehensive. Midwest College of Oriental Medicine. New School for Massage. Neuromuscular Therapy. Visceral and Neural Manipulation, Barral Institute.</p></div>
+      </article>
+      <article>
+        <img src="img/team-shannon.webp" width="640" height="640" loading="lazy" alt="Shannon Hershman">
+        <div class="stack"><h3>Shannon Hershman</h3><p class="role">Fascial Stretch Therapist, senior instructor</p>
+        <p>Danced professionally from 2002 to 2014 and has taught dance for over 20 years. Continuing education in pre and postnatal Pilates.</p>
+        <p class="small">B.A. Biology, La Roche College. PHI Pilates. BASI Comprehensive. Fascial Stretch Therapist Level 3.</p></div>
+      </article>
+      <article>
+        <img src="img/team-amy.webp" width="640" height="640" loading="lazy" alt="Amy Young">
+        <div class="stack"><h3>Amy Young</h3><p class="role">Associate instructor</p>
+        <p>An occupational therapist and certified hand therapist who found Pilates during her own rehabilitation after an athletic injury. Welcomes all ability levels.</p>
+        <p class="small">B.S. Kinesiology, University of Michigan. M.S. Occupational Therapy, Boston University. Pilates Artistry Comprehensive Training.</p></div>
+      </article>
+    </div>
+    <div class="pricegrid">
+      <div class="stack">
+        <h3>Teacher training</h3>
+        <p>Thinking about teaching? The studio points future instructors to BASI Pilates, the comprehensive program most of this team completed. BASI lists upcoming courses and offers a free consultation call.</p>
+        <a href="https://www.basipilates.com/find-courses/" target="_blank" rel="noopener">Find BASI courses</a>
+      </div>
+      <div class="stack">
+        <h3>Work at Centered</h3>
+        <p>The studio welcomes inquiries from wellness and fitness professionals about renting space, and from Pilates students in a 500 hour comprehensive program about apprenticeships.</p>
+        <a href="#visit" data-jump="contact-form">Send a note</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS AND GIFTS -->
+<section class="view" data-view="events" data-title="Parties and gifts" hidden>
+  <header class="banner photo">
+    <img src="img/reformer-stretch.webp" width="1600" height="1067" alt="A client in a side stretch on a reformer, with a second client behind her">
+    <div class="wrap">
+      <p class="label"><span class="spring" aria-hidden="true"></span>Private parties and gift certificates</p>
+      <h1>Bring the group. Or <em>send someone.</em></h1>
+      <p class="lede">Birthdays, bachelorettes and special gatherings in the studio, plus gift certificates for sessions and wellness services.</p>
+      <div class="hero-cta"><a class="btn" href="#events" data-jump="req-party">Ask about a date</a></div>
+    </div>
+  </header>
+  <div class="wrap split top">
+    <div class="stack-lg">
+      <table class="prices">
+        <caption>Private party workouts</caption>
+        <tbody>
+          <tr><th scope="row">Pilates mat workout, 50 minutes<small>Minimum 6, maximum 15 guests</small></th><td>$30 per guest</td></tr>
+          <tr><th scope="row">Pilates equipment workout, 50 minutes<small>Minimum 4, maximum 6 guests</small></th><td>$42 per guest</td></tr>
+          <tr><th scope="row">Bubbly toast<small>Extra time to mingle and take photos after class</small></th><td>$5 per guest</td></tr>
+        </tbody>
+      </table>
+      <div class="stack">
+        <h3>How booking works</h3>
+        <ul class="fine">
+          <li>A 50% non-refundable deposit is due 14 days before the event. The rest is due the day of the party.</li>
+          <li>Four days before, send the first and last name of each guest.</li>
+          <li>Each guest signs the studio's liability waiver before class.</li>
+          <li>You get a final confirmation once the deposit is received.</li>
+        </ul>
+      </div>
+      <div class="panel stack">
+        <h2>Gift certificates</h2>
+        <p>Gift certificates are sold through the studio's Mindbody online store as a custom amount and emailed to the recipient. They expire one year from purchase.</p>
+        <a class="btn ghost sm" href="https://clients.mindbodyonline.com/ASP/su1.asp?studioid=38491&amp;tg" target="_blank" rel="noopener">Buy on Mindbody</a>
+        <p class="small">This link is the studio's real Mindbody page and opens in a new tab. In Mindbody, choose Online Store, then Gift Cards.</p>
+      </div>
+    </div>
+    <form class="card stack" id="req-party" data-form="party" data-kind="Party inquiry">
+      <h2>Ask about a date</h2>
+      <p class="small">Share a few details and the studio replies with availability.</p>
+      <div class="fields">
+        <div class="field"><label for="pt-name">Name</label><input id="pt-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="pt-email">Email</label><input id="pt-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="pt-date">Preferred date</label><input id="pt-date" name="date" type="date" required></div>
+        <div class="field"><label for="pt-guests">Guests</label><input id="pt-guests" name="guests" type="number" min="4" max="15" inputmode="numeric" required></div>
+        <div class="field full"><label for="pt-type">Workout</label>
+          <select id="pt-type" name="workout">
+            <option>Mat workout, 6 to 15 guests</option>
+            <option>Equipment workout, 4 to 6 guests</option>
+          </select>
+        </div>
+        <div class="field full"><label class="check" for="pt-toast"><input id="pt-toast" name="toast" type="checkbox" value="Yes"> Add the bubbly toast</label></div>
+        <div class="field full"><label for="pt-notes">Occasion and requests <span class="opt">(optional)</span></label><textarea id="pt-notes" name="notes"></textarea></div>
+      </div>
+      <button class="btn" type="submit">Send inquiry</button>
+      <p class="demo-flag">Demo form. It saves to this browser only and shows up in the staff inbox. Nothing is sent to the studio.</p>
+    </form>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="view" data-view="visit" data-title="Visit" hidden>
+  <header class="banner ink plain">
+    
+    <div class="wrap">
+      <p class="label"><span class="spring" aria-hidden="true"></span>Visit and contact</p>
+      <h1>435 W <em>North Avenue.</em></h1>
+      <p class="lede">On North Avenue at Hudson, where Old Town meets Lincoln Park.</p>
+    </div>
+  </header>
+  <div class="wrap stack-lg">
+    <div class="visit-grid">
+      <figure class="map">
+          <svg viewBox="0 0 560 380" role="img" aria-label="Sketch map. The studio is on North Avenue at Hudson Avenue. Metered parking is on North Avenue and Hudson Avenue by the studio. Free street parking is sometimes available on Cleveland, Hudson and Sedgwick north of North Avenue.">
+            <g stroke="#ffffff" stroke-linecap="butt" fill="none">
+              <path d="M0 236H560" stroke-width="30"/>
+              <path d="M110 0V380M300 0V380M470 0V380" stroke-width="18"/>
+            </g>
+            <g fill="none" stroke="#0b6a72" stroke-width="4" stroke-dasharray="10 7">
+              <path d="M96 24V200M124 24V200M286 24V200M314 24V200M456 24V200M484 24V200"/>
+            </g>
+            <g fill="none" stroke="#eeb21c" stroke-width="5">
+              <path d="M150 256H286M314 256H420M286 262V318M314 262V318"/>
+            </g>
+            <g font-family="Instrument Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#4d5d64" letter-spacing="1">
+              <text x="14" y="240">W NORTH AVE</text>
+              <text transform="translate(114 196) rotate(-90)">N CLEVELAND AVE</text>
+              <text transform="translate(304 196) rotate(-90)">N HUDSON AVE</text>
+              <text transform="translate(474 196) rotate(-90)">N SEDGWICK ST</text>
+            </g>
+            <g font-family="Fraunces, Georgia, serif" font-style="italic" font-size="18" fill="#9fb0b2" text-anchor="middle">
+              <text x="385" y="110">Lincoln Park</text>
+              <text x="385" y="340">Old Town</text>
+            </g>
+            <circle cx="262" cy="282" r="26" fill="#84d3d4" opacity="0.45"/>
+            <circle cx="262" cy="282" r="11" fill="#0f1719"/>
+            <circle cx="262" cy="282" r="4" fill="#ffc940"/>
+            <g font-family="Instrument Sans, Arial, sans-serif" fill="#0f1719">
+              <text x="246" y="278" text-anchor="end" font-size="15" font-weight="700">Centered on North</text>
+              <text x="246" y="296" text-anchor="end" font-size="13">435 W North Ave</text>
+            </g>
+            <g transform="translate(526 34)" fill="none" stroke="#0f1719" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M0 22V-8M-7 0L0 -9L7 0"/>
+            </g>
+            <text x="526" y="74" text-anchor="middle" font-family="Instrument Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f1719">N</text>
+          </svg>
+          <figcaption><span style="--k:#eeb21c">Metered parking</span><span style="--k:#0b6a72">Free street parking, sometimes</span><em>Sketch from the studio's parking notes. Not to scale.</em></figcaption>
+        </figure>
+      <div class="facts col">
+      <div>
+        <p class="label">Address</p>
+        <address>435 W North Avenue<br>Chicago, IL 60610</address>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=435+W+North+Ave%2C+Chicago%2C+IL+60610" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <div>
+        <p class="label">Phone and email</p>
+        <p class="copyable num">(312) 255-8883</p>
+        <p class="copyable">centeredonnorth@gmail.com</p>
+        <a href="tel:+13122558883">Call the studio</a>
+      </div>
+      <div>
+        <p class="label">When to come</p>
+        <p>Group classes run on the weekly schedule. Private sessions and wellness services are by appointment.</p>
+        <a href="#classes">See class times</a>
+      </div>
+    </div>
+    </div>
+    <div class="split top">
+      <div class="stack">
+        <h2>Before your first visit</h2>
+        <details open>
+          <summary>Where do I park?</summary>
+          <p>Metered parking is available on Hudson Avenue and on North Avenue right in front of the studio. Free street parking is sometimes available on Cleveland, Hudson and Sedgwick north of North Avenue. Check posted signs.</p>
+        </details>
+        <details>
+          <summary>What should I do when I arrive?</summary>
+          <p>Come 5 to 10 minutes early and enter quietly, since a session may be in progress. Take off your shoes at the entrance, put away your things and silence your phone. There is storage for bags and coats, a changing room and secured lockers.</p>
+        </details>
+        <details>
+          <summary>What should I wear and bring?</summary>
+          <p>Comfortable athletic clothing. Most people practice in bare feet. If you prefer socks, bring grip socks. There is a filtered water dispenser, so bring a reusable bottle. Please skip perfume and cologne.</p>
+        </details>
+        <details>
+          <summary>I am new to Pilates. How should I begin?</summary>
+          <p>With the intro package of three private sessions. It is the studio's recommended way in before group classes. <a href="#private">Request a first session</a>.</p>
+        </details>
+        <details>
+          <summary>I am recovering from an injury. Can you work with me?</summary>
+          <p>Yes. The team is experienced in exercise modifications for injuries, chronic pain and physical limitations. Please get your physician's approval before starting, and tell your instructor about any serious health conditions.</p>
+        </details>
+        <details>
+          <summary>What is the cancellation policy?</summary>
+          <p>Give 24 hours notice to avoid being charged the full rate. Group class spots can be cancelled online. Private and duet sessions are cancelled with your instructor.</p>
+        </details>
+      </div>
+      <form class="card stack" id="contact-form" data-form="contact" data-kind="Message">
+        <h2>Send the studio a note</h2>
+        <div class="fields">
+          <div class="field"><label for="ct-name">Name</label><input id="ct-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="ct-email">Email</label><input id="ct-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field full"><label for="ct-subject">Subject</label><input id="ct-subject" name="subject" required></div>
+          <div class="field full"><label for="ct-msg">Message</label><textarea id="ct-msg" name="message" required></textarea></div>
+        </div>
+        <button class="btn" type="submit">Send message</button>
+        <p class="demo-flag">Demo form. It saves to this browser only and shows up in the staff inbox. Nothing is sent to the studio.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- STAFF INBOX (hidden route) -->
+<section class="view" data-view="admin" data-title="Staff inbox (demo)" hidden>
+  <header class="banner ink plain">
+    
+    <div class="wrap">
+      <p class="label"><span class="spring" aria-hidden="true"></span>Demo staff inbox</p>
+      <h1>Requests from the site.</h1>
+      <p class="lede">Every form on this concept lands here. This demo has no login and stores requests in this browser only. The real version sits behind a staff login.</p>
+    </div>
+  </header>
+  <div class="wrap stack-lg">
+    <div class="inbox-bar">
+      <p id="inbox-count" class="small" aria-live="polite"></p>
+      <div class="hero-cta">
+        <button class="btn ghost sm" type="button" id="inbox-seed">Add 3 example requests</button>
+        <button class="btn ghost sm" type="button" id="inbox-clear">Clear demo data</button>
+      </div>
+    </div>
+    <ul class="inbox" id="inbox"></ul>
+    <div class="empty" id="inbox-empty" hidden>
+      <h3>No requests yet.</h3>
+      <p>Book a class or send a form anywhere on the site and it shows up here. Or add three labeled examples to see how the list looks.</p>
+      <a class="btn sm" href="#classes">Try booking a class</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="wordmark">Centered <em>on North</em></p>
+    <div class="stack">
+      <p>We make Pilates personal.</p>
+      <address>435 W North Avenue<br>Chicago, IL 60610<br><span class="copyable num">(312) 255-8883</span></address>
+    </div>
+    <ul aria-label="Pages">
+      <li><a href="#classes">Classes</a></li>
+      <li><a href="#private">Private sessions</a></li>
+      <li><a href="#wellness">Wellness services</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+    </ul>
+    <ul aria-label="More">
+      <li><a href="#team">Team</a></li>
+      <li><a href="#events">Parties and gift certificates</a></li>
+      <li><a href="#visit">Visit and contact</a></li>
+      <li><a href="https://www.instagram.com/centeredonnorth/" target="_blank" rel="noopener">Instagram</a></li>
+    </ul>
+    <p class="note"><span>Concept by Jason Kemp. Not the business's live site. Nothing here books or charges.</span><button class="textbtn" type="button" data-open="about">About this concept</button></p>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Quick actions">
+  <a href="tel:+13122558883">Call</a>
+  <a class="go" href="#classes">Book</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=435+W+North+Ave%2C+Chicago%2C+IL+60610" target="_blank" rel="noopener">Directions</a>
+</nav>
+
+<!-- BOOK A CLASS -->
+<dialog id="book" aria-labelledby="book-title">
+  <div class="dlg-head">
+    <div class="stack" style="gap:.3rem"><p class="label">Reserve a spot</p><h2 id="book-title">Book this class</h2></div>
+    <button class="x" type="button" data-close aria-label="Close">&times;</button>
+  </div>
+  <div class="dlg-body">
+    <div class="picked" id="book-picked"></div>
+    <form id="book-form" class="stack">
+      <div class="fields">
+        <div class="field"><label for="bk-name">Name</label><input id="bk-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="bk-email">Email</label><input id="bk-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field full"><label class="check" for="bk-first"><input id="bk-first" name="first" type="checkbox" value="Yes"> This is my first class at Centered</label></div>
+      </div>
+      <p id="bk-code" class="small" hidden>Welcome. Use code <span class="code">Class20</span> at checkout for 20% off your first class or package.</p>
+      <p class="small">Single class $42. Packs and the monthly membership are on the <a href="#pricing" data-close>pricing page</a>.</p>
+      <button class="btn" type="submit">Reserve this spot</button>
+      <p class="demo-flag">Demo. This does not reserve a real spot and it cannot see how full the class is. On the live site this step hands you to the studio's Mindbody checkout for this exact class.</p>
+    </form>
+    <div class="sent" id="book-sent" hidden tabindex="-1">
+      <h3>Saved to the demo inbox.</h3>
+      <p id="book-sent-text"></p>
+      <p class="small">To book for real today, use the studio's Mindbody page.</p>
+      <a class="btn sm" href="https://clients.mindbodyonline.com/ASP/su1.asp?studioid=38491&amp;tg" target="_blank" rel="noopener">Open the studio's Mindbody page</a>
+    </div>
+  </div>
+</dialog>
+
+<!-- ABOUT THIS CONCEPT -->
+<dialog id="about" aria-labelledby="about-title">
+  <div class="dlg-head">
+    <div class="stack" style="gap:.3rem"><p class="label">For the owner</p><h2 id="about-title">About this concept</h2></div>
+    <button class="x" type="button" data-close aria-label="Close">&times;</button>
+  </div>
+  <div class="tabs" role="tablist" aria-label="About this concept">
+    <button role="tab" id="tab-today" aria-controls="panel-today" aria-selected="true" type="button">Today</button>
+    <button role="tab" id="tab-changed" aria-controls="panel-changed" aria-selected="false" type="button" tabindex="-1">What changed</button>
+    <button role="tab" id="tab-plan" aria-controls="panel-plan" aria-selected="false" type="button" tabindex="-1">Plan</button>
+    <button role="tab" id="tab-questions" aria-controls="panel-questions" aria-selected="false" type="button" tabindex="-1">Questions</button>
+  </div>
+  <div class="dlg-body">
+    <div class="tabpanel" role="tabpanel" id="panel-today" aria-labelledby="tab-today">
+      <p>I live a few blocks away in Old Town. I looked at centeredonnorth.com on November 27, 2026, on a phone and a laptop. This is what I saw.</p>
+      <h3>What already works</h3>
+      <ul>
+        <li>The photography is strong and it is clearly your room and your people.</li>
+        <li>The team page shows real depth: kinesiology degrees, BASI training, Balanced Body faculty.</li>
+        <li>Prices are published and clear once you find them.</li>
+        <li>The Mindbody schedule is live, and this Saturday's 9:00 am class showed waitlist only. People want in.</li>
+      </ul>
+      <h3>Where a new visitor gets stuck</h3>
+      <ul>
+        <li>The homepage has no Book button. To reserve a class you open the menu, then What We Offer, then Classes.</li>
+        <li>Prices and the new client offers sit on the Pilates page. The FAQ points people to Pricing, but no page has that name.</li>
+        <li>Private and duet sessions are booked by email. The page has no form or button for it, so the next step is left to the visitor.</li>
+        <li>The footer has an Hours heading with nothing under it. The phone number only appears on the Contact page.</li>
+        <li>Buying a gift certificate takes six written steps on Mindbody.</li>
+        <li>On a phone the schedule widget shows small text and small Sign Up buttons.</li>
+      </ul>
+      <div class="shots">
+        <figure><img src="img/before-home-mobile.webp" width="390" height="844" loading="lazy" alt="Screenshot of the current homepage on a phone: logo, photo and tagline, with no button"><figcaption>Current homepage on a phone. First screen has no action.</figcaption></figure>
+        <figure><img src="img/before-classes-mobile.webp" width="390" height="1850" loading="lazy" alt="Screenshot of the current class schedule widget on a phone"><figcaption>Current class schedule on a phone, three taps in.</figcaption></figure>
+      </div>
+      <p class="small">Platform today: Squarespace, with a Mindbody schedule widget on the Classes page. The layout holds on a phone with no sideways scrolling.</p>
+    </div>
+    <div class="tabpanel" role="tabpanel" id="panel-changed" aria-labelledby="tab-changed" hidden>
+      <ul>
+        <li><strong>Your photography, full width.</strong> The room and the people open every main page, with your aqua used as whole fields of color.</li>
+        <li><strong>The next class on the first screen.</strong> Day, time, class and instructor with one Book button, sitting on the hero.</li>
+        <li><strong>Where are you starting?</strong> One question, three answers, each with its price and one next step.</li>
+        <li><strong>The whole week at a glance.</strong> Seven days side by side, each class in its own color. Tap a class, enter your name, reserve. Mindbody stays behind it for checkout and rosters.</li>
+        <li><strong>The first timer code is visible.</strong> Class20 shows on the homepage, the Classes page and in the booking step.</li>
+        <li><strong>One Pricing page.</strong> Classes, privates, wellness, parties and gift certificates together.</li>
+        <li><strong>Private sessions get a request form.</strong> Requests land in a staff inbox and no longer depend on someone writing an email.</li>
+        <li><strong>A parking sketch.</strong> Your written parking notes drawn as a small map, next to the address and phone.</li>
+        <li><strong>A staff inbox.</strong> Open <a href="#admin" data-close>the demo inbox</a> to see where every form lands.</li>
+      </ul>
+      <h3>What is and is not wired</h3>
+      <ul>
+        <li>The Mindbody links and the directions link are real. The phone number is real.</li>
+        <li>Forms and class booking are demos. They save to your browser only. Nothing is sent, booked or charged.</li>
+        <li>Class times were read from your public Mindbody schedule for the week of November 22, 2026. The concept does not know availability and does not show any.</li>
+        <li>Opening hours are left off because your site does not list them.</li>
+      </ul>
+    </div>
+    <div class="tabpanel" role="tabpanel" id="panel-plan" aria-labelledby="tab-plan" hidden>
+      <ol>
+        <li><strong>Walk through it together.</strong> Fifteen minutes in the studio. You tell me what is wrong or missing.</li>
+        <li><strong>Your content.</strong> Original photos, current bios, confirmed hours and prices.</li>
+        <li><strong>Wire the booking.</strong> Connect the class list to your Mindbody account so times stay current and Reserve goes straight to checkout for that class. Send the forms to a staff inbox behind a login.</li>
+        <li><strong>Launch.</strong> Point centeredonnorth.com at the new site, redirect the old page addresses, and make it visible to Google.</li>
+        <li><strong>Handover.</strong> A short guide for changing prices, bios and offers yourself.</li>
+      </ol>
+      <div class="proposal stack">
+        <h3>How we could structure it</h3>
+        <p>Jason's proposal, open to adjust: I build and launch the site in trade for a studio membership for an agreed number of months. If a flat fee is simpler for you, we do that instead. You keep Mindbody and your domain either way.</p>
+      </div>
+    </div>
+    <div class="tabpanel" role="tabpanel" id="panel-questions" aria-labelledby="tab-questions" hidden>
+      <ol>
+        <li>Yelp and MapQuest list the studio as open 5 am to 9 pm on weekdays and 6 am to 6 pm on weekends. Is that right, or are you open for classes and appointments only?</li>
+        <li>Should requests go to the Gmail address or to info@centeredonnorth.com?</li>
+        <li>Are the published prices and the Class20 code current?</li>
+        <li>Marisa Sully and Monika Sala teach on the schedule but have no bio. Lynne, Jeremy and Kari have bios but were not on that week's class list. Who belongs on the team page?</li>
+        <li>For privates, would you want clients to pick an instructor, or should the studio match them?</li>
+        <li>Do you want class checkout to stay on Mindbody, or happen without leaving the site?</li>
+      </ol>
+    </div>
+  </div>
+</dialog>
+
+<script src="js/site.js"></script>
+</body>
+</html>
